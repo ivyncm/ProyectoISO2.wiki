@@ -1,5 +1,5 @@
 ## Índice
-1. [Introducción](https://github.com/ivyncm/ProyectoISO2/wiki/Home/_edit#introducción)
+1. [Introducción](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#1-introducci%C3%B3n)
 2. [Requisitos](https://github.com/ivyncm/ProyectoISO2/wiki/Home/_edit#requisitos)   
     2.1 [Requisitos no funcionales](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto/_edit#22-requisitos-no-funcionales)
 3. [Introducción](https://github.com/ivyncm/ProyectoISO2/wiki/Home/_edit#Sprints)
