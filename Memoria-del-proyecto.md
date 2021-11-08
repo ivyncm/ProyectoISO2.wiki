@@ -38,5 +38,3 @@ Por su lado Iván se encargó del registro de vacunaciones de la pantalla region
 Rafa se encargó de la implementación en la pantalla nacional de un sistema para calcular el reparto de los lotes en las distintas regiones.
 La consulta de estadísticas fue realizada en conjunto por Iván y Jesús, posteriormente Iván se encargo de su implementación desde la pantalla nacional y Jesús desde la regional con sus consiguientes limitaciones.  
 ![Sprint 3](https://github.com/ivyncm/ProyectoISO2/blob/9e396733d9b85a1378bb603807ccbea183202630/images/Sprint3.png)
-
-
