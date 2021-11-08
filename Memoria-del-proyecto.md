@@ -1,13 +1,13 @@
 ## Índice
 1. [Introducción](https://github.com/ivyncm/ProyectoISO2/wiki/Home/_edit#introducción)
 2. [Requisitos](https://github.com/ivyncm/ProyectoISO2/wiki/Home/_edit#requisitos)   
-    2.1 [Requisitos no funcionales](https://github.com/ivyncm/ProyectoISO2/wiki/Home/_edit#requisitos-no-funcionales)
+    2.1 [Requisitos no funcionales](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto/_edit#22-requisitos-no-funcionales)
 
-## Introducción
+## 1. Introducción
 Debido a la necesidad de llevar el control sobre el proceso de vacunación en España frente a la Covid, el Sistema Nacional de Salud del Ministerio de Sanidad se propone desarrollar un nuevo sistema de información para gestionar lo relativo a la entrega de lotes desde las farmacéuticas, distribución entre comunidades autónomas, y registro de vacunación.   
 El sistema de información será empleado por dos tipos de usuarios, los trabajadores del Sistema Nacional de Salud (SNS) a nivel nacional, y los sanitarios responsables en los diferentes sistemas regionales de salud (SRS).
 
-## Requisitos
+## 2. Requisitos
 Desde el SNS, se podrá realizar la siguiente operativa:
 * Dar de alta la recepción de un nuevo lote de vacunas, para lo que se deberá conocer el número de vacunas recibidas, el tipo de vacuna (nombre y proveedor), así como la fecha de recepción. Al dar de alta el lote el sistema generará un identificador de lote único.
 * Calcular el reparto de vacunas entre las diferentes comunidades autónomas dado un grupo prioritario de vacunación, que tendrá en cuenta diferentes criterios para realizar el cálculo de las diferentes entregas.
@@ -18,9 +18,20 @@ Desde el SRS (nivel regional), se podrá realizar la siguiente operativa:
 * Registrar vacunaciones donde constará, el paciente al que se le administra, la fecha, el tipo de vacuna y el número de dosis.
 * Consultar las estadísticas para su comunidad autónoma tanto del total de vacunas inoculadas, como el porcentaje sobre las dosis recibidas.
 
-## Requisitos no funcionales
+### 2.2 Requisitos no funcionales
 El sistema será desarrollado en java utilizando el entorno de desarrollo Eclipse.   
 Para la base de datos hemos hecho uso de JDLC (Java Database Connectivity).
 El proyecto será desarrollado utilizando una metodología de desarrollo ágil (scrum)
+
+## 3. Sprints
+### Primer Sprint
+En el primer sprint el grupo contaba con dos miembros por lo que se añadieron dos tareas.    
+Por una parte Iván se encargo de la implementación de la base de datos, mientras que Jesús comenzaba con el desarrollo del esqueleto de nuestro programa.
+
+### Segundo Sprint
+Para este sprint se incorporó un nuevo miembro por lo que cada reparto de tareas incluía un CDU más.
+A Rafa se le asignó la tarea de dar de alta una nueva entrega de vacunas.
+La tarea de dar de alta un nuevo lote se le encomendó a Jesús. Tanto este CDU como el que realizó Rafa forman parte de la pantalla Nacional.
+Por su lado Iván se encargó del registro de vacunaciones de la pantalla regional.
 
 
