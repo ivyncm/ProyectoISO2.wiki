@@ -2,6 +2,7 @@
 1. [Introducción](https://github.com/ivyncm/ProyectoISO2/wiki/Home/_edit#introducción)
 2. [Requisitos](https://github.com/ivyncm/ProyectoISO2/wiki/Home/_edit#requisitos)   
     2.1 [Requisitos no funcionales](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto/_edit#22-requisitos-no-funcionales)
+3. [Introducción](https://github.com/ivyncm/ProyectoISO2/wiki/Home/_edit#Sprints)
 
 ## 1. Introducción
 Debido a la necesidad de llevar el control sobre el proceso de vacunación en España frente a la Covid, el Sistema Nacional de Salud del Ministerio de Sanidad se propone desarrollar un nuevo sistema de información para gestionar lo relativo a la entrega de lotes desde las farmacéuticas, distribución entre comunidades autónomas, y registro de vacunación.   
