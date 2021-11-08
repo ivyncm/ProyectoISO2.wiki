@@ -19,9 +19,9 @@ Desde el SRS (nivel regional), se podrá realizar la siguiente operativa:
 * Consultar las estadísticas para su comunidad autónoma tanto del total de vacunas inoculadas, como el porcentaje sobre las dosis recibidas.
 
 ### 2.2 Requisitos no funcionales
-El sistema será desarrollado en java utilizando el entorno de desarrollo Eclipse.   
+El sistema será desarrollado en java utilizando el entorno de desarrollo Eclipse en conjunto con el servicio GitHub.   
 Para la base de datos hemos hecho uso de JDLC (Java Database Connectivity).
-El proyecto será desarrollado utilizando una metodología de desarrollo ágil (scrum)
+El proyecto será desarrollado utilizando una metodología de desarrollo ágil (scrum).
 
 ## 3. Sprints
 ### Primer Sprint
@@ -33,5 +33,10 @@ Para este sprint se incorporó un nuevo miembro por lo que cada reparto de tarea
 A Rafa se le asignó la tarea de dar de alta una nueva entrega de vacunas.
 La tarea de dar de alta un nuevo lote se le encomendó a Jesús. Tanto este CDU como el que realizó Rafa forman parte de la pantalla Nacional.
 Por su lado Iván se encargó del registro de vacunaciones de la pantalla regional.
+![Sprint 2](https://github.com/ivyncm/ProyectoISO2/blob/9e396733d9b85a1378bb603807ccbea183202630/images/sprint2.png)
+### Tercer Sprint
+Rafa se encargó de la implementación en la pantalla nacional de un sistema para calcular el reparto de los lotes en las distintas regiones.
+La consulta de estadísticas fue realizada en conjunto por Iván y Jesús, posteriormente Iván se encargo de su implementación desde la pantalla nacional y Jesús desde la regional con sus consiguientes limitaciones.  
+![Sprint 3](https://github.com/ivyncm/ProyectoISO2/blob/9e396733d9b85a1378bb603807ccbea183202630/images/Sprint3.png)
 
 
