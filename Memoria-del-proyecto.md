@@ -45,5 +45,5 @@ La consulta de estadísticas fue realizada en conjunto por Iván y Jesús, poste
 ![Sprint 3](https://github.com/ivyncm/ProyectoISO2/blob/9e396733d9b85a1378bb603807ccbea183202630/images/Sprint3.png)
 
 ## 4. Incidencias.
-A la hora de hacer check out y trasladar el código del repositorio remoto al repositorio local, nos encontramos con que el JRE no era el mismo en todos nuestros entornos, eso nos hizo perder tiempo en encontrar el problema. Llegamos a un acuerdo y nos instalamos la versión 11, cada que queríamos ejecutar teníamos que confirmar que estuviera esa versión.
-También tuvimos problema con una de las clases, concretamente vacunación.java, no revisamos bien cuando creamos el esqueleto con la ayuda de visual paradigm y en los primeros pasos del proyecto y la utilización de Github para compartir el código dio bastantes problemas. 
+A la hora de hacer check out y trasladar el código del repositorio remoto al repositorio local, nos encontramos con que el JRE no era el mismo en todos nuestros entornos, eso nos hizo perder tiempo en encontrar el problema. Llegamos a un acuerdo y nos instalamos la versión 11, cada vez que queríamos ejecutar el programa teníamos que confirmar que estuviera esa versión.
+También tuvimos problemas con una de las clases, concretamente vacunación.java, no revisamos bien cuando creamos el esqueleto con la ayuda de visual paradigm y en los primeros pasos del proyecto y la utilización de Github para compartir el código dio bastantes problemas. 
