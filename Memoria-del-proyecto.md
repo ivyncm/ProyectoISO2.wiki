@@ -6,7 +6,7 @@
     3.1 [Primer Sprint](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#primer-sprint)    
     3.2 [Segundo Sprint](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#segundo-sprint)    
     3.3 [Tercer Sprint](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#tercer-sprint)  
-4. [Calidad del Software](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#4-Calidad del Software)    
+4. [Calidad del Software](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#4-Calidad)    
 5. [Pruebas](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#5-pruebas)
 7. [Incidencias](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#7-incidencias)
 
