@@ -46,7 +46,7 @@ Rafa se encargó de la implementación en la pantalla nacional de un sistema par
 La consulta de estadísticas fue realizada en conjunto por Iván y Jesús, posteriormente Iván se encargo de su implementación desde la pantalla nacional y Jesús desde la regional con sus consiguientes limitaciones.  
 ![Sprint 3](https://github.com/ivyncm/ProyectoISO2/blob/9e396733d9b85a1378bb603807ccbea183202630/images/Sprint3.png)
 
-## 4. Calidad del software.
+## 4. Calidad.
 Para medir la calidad del software utilizamos la herramienta de sonarcloud. La primera vez que hicimos un análisis a nuestro proyecto, nos dio una seria de valores que tendríamos que mejorar para hacer las cosas mejor.
 Estos fueron los resultados del primer análisis.
 ![Calidad1] (https://github.com/ivyncm/ProyectoISO2/blob/9e396733d9b85a1378bb603807ccbea183202630/images)
