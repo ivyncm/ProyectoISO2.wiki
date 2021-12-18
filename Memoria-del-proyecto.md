@@ -5,8 +5,10 @@
 3. [Sprints](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#3-sprints)    
     3.1 [Primer Sprint](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#primer-sprint)    
     3.2 [Segundo Sprint](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#segundo-sprint)    
-    3.3 [Tercer Sprint](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#tercer-sprint)    
-4. [Incidencias](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#4-incidencias)
+    3.3 [Tercer Sprint](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#tercer-sprint)  
+4. [Calidad del Software](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#4-Calidad del Software)    
+5. [Pruebas](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#5-pruebas)
+7. [Incidencias](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#7-incidencias)
 
 ## 1. Introducción
 Debido a la necesidad de llevar el control sobre el proceso de vacunación en España frente a la Covid, el Sistema Nacional de Salud del Ministerio de Sanidad se propone desarrollar un nuevo sistema de información para gestionar lo relativo a la entrega de lotes desde las farmacéuticas, distribución entre comunidades autónomas, y registro de vacunación.   
@@ -51,8 +53,8 @@ Estos fueron los resultados del primer análisis.
 
 Atendiendo a las indicaciones de la herramienta y revisando el código, se llegó a una duplicación de código nula. El _code smell_, en cambio se consiguió que fuera en tendencia bajista. Se tenían 13 bugs que se consiguieron reducir, la mayoría venían de la parte de persistencia, por lo que estaban focalizados y se solventaron con ligereza.
 
-## 4. Testing.
+## 5. Pruebas.
 
-## 4. Incidencias.
+## 6. Incidencias.
 A la hora de hacer check out y trasladar el código del repositorio remoto al repositorio local, nos encontramos con que el JRE no era el mismo en todos nuestros entornos, eso nos hizo perder tiempo en encontrar el problema. Llegamos a un acuerdo y nos instalamos la versión 11, cada vez que queríamos ejecutar el programa teníamos que confirmar que estuviera esa versión.
 También tuvimos problemas con una de las clases, concretamente vacunación.java, no revisamos bien cuando creamos el esqueleto con la ayuda de visual paradigm y en los primeros pasos del proyecto y la utilización de Github para compartir el código dio bastantes problemas. 
