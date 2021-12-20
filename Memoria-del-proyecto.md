@@ -49,12 +49,20 @@ La consulta de estadísticas fue realizada en conjunto por Iván y Jesús, poste
 ## 4. Calidad.
 Para medir la calidad del software utilizamos la herramienta de sonarcloud. La primera vez que hicimos un análisis a nuestro proyecto, nos dio una seria de valores que tendríamos que mejorar para hacer las cosas mejor.
 Estos fueron los resultados del primer análisis.
-![Calidad1] (https://github.com/ivyncm/ProyectoISO2/blob/9e396733d9b85a1378bb603807ccbea183202630/images)
+![Calidad1](https://github.com/ivyncm/ProyectoISO2/blob/recursos/Images/PrimerAnalisis.jpeg)
+
+Se trabajó en lo primero de todo en eliminar los _bugs_ que es lo principal, una vez se tenía esa tarea, se siguió con el _security hostpot_, que se trataba de un fallo con la función random.
+Una vez realizadas esas dos tareas, se procedió a crear una clase auxiliar y así eliminar toda la duplicación, ya que venía especialmente de métodos repetidos en diferentes clases. Por último al hacer las otras labores, el _code smell_ se redujo un poco, por lo que se trató de reducir lo máximo posible. En esta tarea se unieron entre los tres integrantes.
+Así quedó el código antes de realizar las pruebas.
+![Calidad2](https://github.com/ivyncm/ProyectoISO2/blob/recursos/Images/AntesTestAnalisis.jpeg)
 
 Atendiendo a las indicaciones de la herramienta y revisando el código, se llegó a una duplicación de código nula. El _code smell_, en cambio se consiguió que fuera en tendencia bajista. Se tenían 13 bugs que se consiguieron reducir, la mayoría venían de la parte de persistencia, por lo que estaban focalizados y se solventaron con ligereza.
 
 ## 5. Pruebas.
+El objetivo de las pruebas es encontrar fallos antes del paso a producción, eso se hizo. Probamos todas las combinaciones válidas e inválidas y todos los puntos de entrada de ejecución.
+Se realizaron pruebas unitarias en el código, ayudándonos de la herramienta _surefire_, se sacaron informes con la herramienta _jacoco_ y se comprobó la cobertura con la ayuda de _sonarcloud_.
 
 ## 6. Incidencias.
-A la hora de hacer check out y trasladar el código del repositorio remoto al repositorio local, nos encontramos con que el JRE no era el mismo en todos nuestros entornos, eso nos hizo perder tiempo en encontrar el problema. Llegamos a un acuerdo y nos instalamos la versión 11, cada vez que queríamos ejecutar el programa teníamos que confirmar que estuviera esa versión.
-También tuvimos problemas con una de las clases, concretamente vacunación.java, no revisamos bien cuando creamos el esqueleto con la ayuda de visual paradigm y en los primeros pasos del proyecto y la utilización de Github para compartir el código dio bastantes problemas. 
+A la hora de hacer _check out_ y trasladar el código del repositorio remoto al repositorio local, nos encontramos con que el JRE no era el mismo en todos nuestros entornos, eso nos hizo perder tiempo en encontrar el problema. Llegamos a un acuerdo y nos instalamos la versión 11, cada vez que queríamos ejecutar el programa teníamos que confirmar que estuviera esa versión.
+También tuvimos problemas con una de las clases, concretamente vacunación.java, no revisamos bien cuando creamos el esqueleto con la ayuda de _visual paradigm_ y en los primeros pasos del proyecto y la utilización de Github para compartir el código dio bastantes problemas.
+También en la segunda parte de las prácticas se tuvieron bastantes problemas con la herramienta _jacoco_, la versión de java y la de _jacoco_ no eran compatibles, además cuando arreglamos ese problema, surgió otro. Esta vez fue que nos sobraban líneas en el pom.
