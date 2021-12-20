@@ -9,7 +9,7 @@
 4. [Calidad del Software](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#4-Calidad)    
 5. [Pruebas](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#5-pruebas)
 6. [Mantenimiento](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#6-mantenimiento)
-7. [Manual](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#7-manual-usuario)
+7. [Manual de usuario](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#7-manual-usuario)
 8. [Incidencias](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#7-incidencias)
 
 ## 1. Introducción.
