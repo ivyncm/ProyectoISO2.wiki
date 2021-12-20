@@ -9,14 +9,15 @@
 4. [Calidad del Software](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#4-Calidad)    
 5. [Pruebas](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#5-pruebas)
 6. [Mantenimiento](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#6-mantenimiento)
-7. [Incidencias](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#7-incidencias)
+7. [Manual](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#7-manual-usuario)
+8. [Incidencias](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#7-incidencias)
 
-## 1. Introducción
+## 1. Introducción.
 Debido a la necesidad de llevar el control sobre el proceso de vacunación en España frente a la Covid, el Sistema Nacional de Salud del Ministerio de Sanidad se propone desarrollar un nuevo sistema de información para gestionar lo relativo a la entrega de lotes desde las farmacéuticas, distribución entre comunidades autónomas, y registro de vacunación.   
 El sistema de información será empleado por dos tipos de usuarios, los trabajadores del Sistema Nacional de Salud (SNS) a nivel nacional, y los sanitarios responsables en los diferentes sistemas regionales de salud (SRS).
 Se ha utilizado maven como software de gestión y construcción del proyecto, esto permitió introducir dependencias de otros módulos y componentes externos y abrió un abanico de comandos para ejecutar herramientas y compilar de forma correcta cada paso.
 
-## 2. Requisitos
+## 2. Requisitos.
 Desde el SNS, se podrá realizar la siguiente operativa:
 * Dar de alta la recepción de un nuevo lote de vacunas, para lo que se deberá conocer el número de vacunas recibidas, el tipo de vacuna (nombre y proveedor), así como la fecha de recepción. Al dar de alta el lote el sistema generará un identificador de lote único.
 * Calcular el reparto de vacunas entre las diferentes comunidades autónomas dado un grupo prioritario de vacunación, que tendrá en cuenta diferentes criterios para realizar el cálculo de las diferentes entregas.
@@ -32,7 +33,7 @@ El sistema será desarrollado en java utilizando el entorno de desarrollo Eclips
 Para la base de datos hemos hecho uso de JDLC (Java Database Connectivity).
 El proyecto será desarrollado utilizando una metodología de desarrollo ágil (scrum).
 
-## 3. Sprints
+## 3. Sprints.
 ### Primer Sprint
 En el primer sprint el grupo contaba con dos miembros por lo que se añadieron dos tareas.    
 Por una parte Iván se encargo de la implementación de la base de datos, mientras que Jesús comenzaba con el desarrollo del esqueleto de nuestro programa.
@@ -73,9 +74,11 @@ Además se realizaron las pruebas de algunos métodos forma teórica. Principalm
 ![Pruebas3](https://github.com/ivyncm/ProyectoISO2/blob/recursos/Images/testCalcularEntregasRegion.png)
 ![Pruebas4](https://github.com/ivyncm/ProyectoISO2/blob/recursos/Images/testRegistrarVacunacion.png)
 
-## 6. Mantenimiento
+## 6. Mantenimiento.
 
-## 7. Incidencias.
+## 7. Manual de usuario.
+
+## 8. Incidencias.
 A la hora de hacer _check out_ y trasladar el código del repositorio remoto al repositorio local, nos encontramos con que el JRE no era el mismo en todos nuestros entornos, eso nos hizo perder tiempo en encontrar el problema. Llegamos a un acuerdo y nos instalamos la versión 11, cada vez que queríamos ejecutar el programa teníamos que confirmar que estuviera esa versión.
 También tuvimos problemas con una de las clases, concretamente vacunación.java, no revisamos bien cuando creamos el esqueleto con la ayuda de _visual paradigm_ y en los primeros pasos del proyecto y la utilización de Github para compartir el código dio bastantes problemas.
 También en la segunda parte de las prácticas se tuvieron bastantes problemas con la herramienta _jacoco_, la versión de java y la de _jacoco_ no eran compatibles, además cuando arreglamos ese problema, surgió otro. Esta vez fue que nos sobraban líneas en el pom.
