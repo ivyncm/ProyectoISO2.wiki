@@ -13,6 +13,7 @@
 ## 1. Introducción
 Debido a la necesidad de llevar el control sobre el proceso de vacunación en España frente a la Covid, el Sistema Nacional de Salud del Ministerio de Sanidad se propone desarrollar un nuevo sistema de información para gestionar lo relativo a la entrega de lotes desde las farmacéuticas, distribución entre comunidades autónomas, y registro de vacunación.   
 El sistema de información será empleado por dos tipos de usuarios, los trabajadores del Sistema Nacional de Salud (SNS) a nivel nacional, y los sanitarios responsables en los diferentes sistemas regionales de salud (SRS).
+Se ha utilizado maven como software de gestión y construcción del proyecto, esto permitió introducir dependencias de otros módulos y componentes externos y abrió un abanico de comandos para ejecutar herramientas y compilar de forma correcta cada paso.
 
 ## 2. Requisitos
 Desde el SNS, se podrá realizar la siguiente operativa:
