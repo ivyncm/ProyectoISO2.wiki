@@ -1,5 +1,5 @@
 ## Índice
-1. [Introducción](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#1-introducci%C3%B3n)
+1. [Introducción](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#1-introduccion)
 2. [Requisitos](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#2-requisitos)   
     2.1 [Requisitos no funcionales](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#22-requisitos-no-funcionales)
 3. [Sprints](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#3-sprints)    
@@ -8,6 +8,7 @@
     3.3 [Tercer Sprint](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#tercer-sprint)  
 4. [Calidad del Software](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#4-Calidad)    
 5. [Pruebas](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#5-pruebas)
+6. [Mantenimiento](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#6-mantenimiento)
 7. [Incidencias](https://github.com/ivyncm/ProyectoISO2/wiki/Memoria-del-proyecto#7-incidencias)
 
 ## 1. Introducción
@@ -72,9 +73,9 @@ Además se realizaron las pruebas de algunos métodos forma teórica. Principalm
 ![Pruebas3](https://github.com/ivyncm/ProyectoISO2/blob/recursos/Images/testCalcularEntregasRegion.png)
 ![Pruebas4](https://github.com/ivyncm/ProyectoISO2/blob/recursos/Images/testRegistrarVacunacion.png)
 
+## 6. Mantenimiento
 
-
-## 6. Incidencias.
+## 7. Incidencias.
 A la hora de hacer _check out_ y trasladar el código del repositorio remoto al repositorio local, nos encontramos con que el JRE no era el mismo en todos nuestros entornos, eso nos hizo perder tiempo en encontrar el problema. Llegamos a un acuerdo y nos instalamos la versión 11, cada vez que queríamos ejecutar el programa teníamos que confirmar que estuviera esa versión.
 También tuvimos problemas con una de las clases, concretamente vacunación.java, no revisamos bien cuando creamos el esqueleto con la ayuda de _visual paradigm_ y en los primeros pasos del proyecto y la utilización de Github para compartir el código dio bastantes problemas.
 También en la segunda parte de las prácticas se tuvieron bastantes problemas con la herramienta _jacoco_, la versión de java y la de _jacoco_ no eran compatibles, además cuando arreglamos ese problema, surgió otro. Esta vez fue que nos sobraban líneas en el pom.
