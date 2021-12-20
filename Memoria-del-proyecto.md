@@ -61,6 +61,16 @@ Atendiendo a las indicaciones de la herramienta y revisando el código, se lleg�
 ## 5. Pruebas.
 El objetivo de las pruebas es encontrar fallos antes del paso a producción, eso se hizo. Probamos todas las combinaciones válidas e inválidas y todos los puntos de entrada de ejecución.
 Se realizaron pruebas unitarias en el código, ayudándonos de la herramienta _surefire_, se sacaron informes con la herramienta _jacoco_ y se comprobó la cobertura con la ayuda de _sonarcloud_.
+Tras realizar los _test_ y conseguir la cobertura que se deseaba se procedió a analizar el codigo con _sonarcloud_. Salieron diferentes _bugs_, _code smell_ y duplicaciones dicionales, tras realizar tareas de mantenimiento se consiguió esta estadística.
+![Pruebas](https://github.com/ivyncm/ProyectoISO2/blob/recursos/Images/desoyesdeTest.png)
+
+Además se realizaron las pruebas de algunos métodos forma teórica. Principalmente son métodos de clases controladoras.
+![Pruebas1](https://github.com/ivyncm/ProyectoISO2/blob/recursos/Images/testAltaEntregaVacunas.png)
+![Pruebas2](https://github.com/ivyncm/ProyectoISO2/blob/recursos/Images/testAltaNuevoLote.png)
+![Pruebas3](https://github.com/ivyncm/ProyectoISO2/blob/recursos/Images/testCalcularEntregasRegion.png)
+![Pruebas4](https://github.com/ivyncm/ProyectoISO2/blob/recursos/Images/testRegistrarVacunacion.png)
+
+
 
 ## 6. Incidencias.
 A la hora de hacer _check out_ y trasladar el código del repositorio remoto al repositorio local, nos encontramos con que el JRE no era el mismo en todos nuestros entornos, eso nos hizo perder tiempo en encontrar el problema. Llegamos a un acuerdo y nos instalamos la versión 11, cada vez que queríamos ejecutar el programa teníamos que confirmar que estuviera esa versión.
