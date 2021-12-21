@@ -75,8 +75,13 @@ Además se realizaron las pruebas de algunos métodos forma teórica. Principalm
 ![Pruebas4](https://github.com/ivyncm/ProyectoISO2/blob/recursos/Images/testRegistrarVacunacion.png)
 
 ## 6. Mantenimiento.
+Se realizó mantenimiento correctivo a la hora de controlar lo del dni, en la primera versión se podía una cadena cualquiera en el campo dni, con la corrección realizada se controló que tuviera el formato español.
+En relación al mantenimiento adaptativo, que trata de adaptar cambios al entorno, corregimos la versión de _jacoco_ ya que con la versión de java que se usaba era incompatible. Hablando sobre el mantenimiento preventivo también se trabajó en ello, de manera que la duplicación prácticamente venia de métodos repetidos en varias clases, por lo que se creó una clase Auxiliar y se encapsularon todos ahí. También todo lo tratado en calidad se podría introducir como mantenimiento preventivo.
 
 ## 7. Manual de usuario.
+Para ejecutar la pantalla nacional, se ejecuta a través de pantallaGestionSistemaSaludNacional.java. Si se quisieran revisar las estadísticas nacionales se puede acceder desde esta pantalla
+Para ejecutar la pantalla regional, se ejecuta a través de pantallaGestionSistemaRegionalSalud.java. Si se quisieran revisar las estadísticas regionales, se puede acceder desde esta pantalla, se elige región al iniciar la pantalla y muestra sus estadísticas.
+Ambas pantallas constan de un menú que funciona mediante la introducción de números.  
 
 ## 8. Incidencias.
 A la hora de hacer _check out_ y trasladar el código del repositorio remoto al repositorio local, nos encontramos con que el JRE no era el mismo en todos nuestros entornos, eso nos hizo perder tiempo en encontrar el problema. Llegamos a un acuerdo y nos instalamos la versión 11, cada vez que queríamos ejecutar el programa teníamos que confirmar que estuviera esa versión.
