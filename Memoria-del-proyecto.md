@@ -66,7 +66,7 @@ El objetivo de las pruebas es encontrar fallos antes del paso a producción, eso
 Se realizaron pruebas unitarias en el código, ayudándonos de la herramienta _surefire_, se sacaron informes con la herramienta _jacoco_ y se comprobó la cobertura con la ayuda de _sonarcloud_.
 Tras realizar los _test_ y conseguir la cobertura que se deseaba se procedió a analizar el codigo con _sonarcloud_. Salieron diferentes _bugs_, _code smell_ y duplicaciones dicionales, tras realizar tareas de mantenimiento se consiguió esta estadística.
 Se consiguió pasar todos los parámetros de calidad, ya que es un principal objetivo estratégico para las organizaciones. 
-![Pruebas](https://github.com/ivyncm/ProyectoISO2/blob/recursos/Images/desoyesdeTest.png)
+![Pruebas](https://github.com/ivyncm/ProyectoISO2/blob/recursos/Images/analisisFinal.png)
 
 Además se realizaron las pruebas de algunos métodos forma teórica. Principalmente son métodos de clases controladoras.
 ![Pruebas1](https://github.com/ivyncm/ProyectoISO2/blob/recursos/Images/testAltaEntregaVacunas.png)
